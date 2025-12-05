@@ -1,4 +1,4 @@
-import datetim
+import datetimE
 import os
 
 def write_daily_log():
